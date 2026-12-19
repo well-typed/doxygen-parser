@@ -124,7 +124,7 @@ test-suite test-doxygen-parser
   -- External dependencies
   build-depends:
     , containers        >=0.6.5.1 && <0.9
-    , QuickCheck        >=2.14.3  && <2.16
+    , QuickCheck        >=2.14.3  && <2.20
     , tasty             >=1.5     && <1.6
     , tasty-hunit       >=0.10.2  && <0.11
     , tasty-quickcheck  >=0.10.2  && <0.12
